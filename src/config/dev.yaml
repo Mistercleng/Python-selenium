@@ -1,0 +1,28 @@
+app:
+  base_url: "http://localhost:3000"
+  api_base_url: "http://localhost:3000/api"
+  name: "My Application"
+
+browser:
+  type: "chrome"
+  headless: false
+  window_size:
+    width: 1920
+    height: 1080
+
+timeouts:
+  default: 10
+  implicit: 5
+  page_load: 30
+
+credentials:
+  default:
+    username: "user@example.com"
+    password: "password123"
+  admin:
+    username: "admin@example.com"
+    password: "admin123"
+
+logging:
+  level: "DEBUG"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

@@ -1,0 +1,28 @@
+app:
+  base_url: "https://example.com"
+  api_base_url: "https://example.com/api"
+  name: "My Application"
+
+browser:
+  type: "chrome"
+  headless: true
+  window_size:
+    width: 1920
+    height: 1080
+
+timeouts:
+  default: 20
+  implicit: 5
+  page_load: 30
+
+credentials:
+  default:
+    username: "prod_user@example.com"
+    password: "prod_password"
+  admin:
+    username: "prod_admin@example.com"
+    password: "prod_admin_password"
+
+logging:
+  level: "WARNING"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
